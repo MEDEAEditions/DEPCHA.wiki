@@ -6,6 +6,8 @@ Chapters 3 and 4 are especially relevant.  In a sense, these books are more like
 
 ![](https://github.com/MEDEAEditions/DEPCHA/blob/master/Literature/images/Accountingforslavery1.jpeg)
 
+![](https://github.com/MEDEAEditions/DEPCHA/blob/master/Literature/images/Accountingforslavery2.jpeg)
+
 
 
 
