@@ -2,6 +2,10 @@
 [TOTEI](#TOTEI)  
 [TORDF](#TORDF)  
 
+# [CSV To RDF via Python](https://github.com/MEDEAEditions/DEPCHA/tree/master/Preprocessing/csvToRDF_python)
+
+* [rdflib 5.0.0](https://rdflib.readthedocs.io/en/stable/)
+
 # [TOTEI](https://github.com/chpollin/UVA_DCP/blob/master/DEPCHA/www/gamsdev/www/depcha-TOTEI.xsl)
 
 preprocesses the XML/TEI before ingest
