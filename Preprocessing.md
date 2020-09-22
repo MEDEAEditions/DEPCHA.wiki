@@ -1,4 +1,5 @@
 ### Table of Contents  
+[CSV To RDF via Python](#csvToRDF)  
 [TOTEI](#TOTEI)  
 [TORDF](#TORDF)  
 
