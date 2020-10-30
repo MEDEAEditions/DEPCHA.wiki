@@ -1,7 +1,7 @@
 # DEPCHA
 
 * [Data Acquisition](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Acquisition)
-* [Data Sets](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Sets)
+* [Data Modelling](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling)
 * [Data Sets](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Sets)
 * [Historical Accounting](https://github.com/MEDEAEditions/DEPCHA/wiki/Historical-Accounting)
 * [Information Visualization](https://github.com/MEDEAEditions/DEPCHA/wiki/Information-Visualization)
