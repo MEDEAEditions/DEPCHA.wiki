@@ -54,7 +54,7 @@ The Wheaton Family Papers include several books covering the period from 1828 to
 * Download → statistical analyses, InfoVis, local/family history
 * learn something about the 
 
-# "Orphan Accounts
+# "Orphan Accounts"
 
 The collection of inventories produced by an office of the Florentine state, called the Magistrati dei Pupilli. This office created in the late 14th century at the request of Florentine families. Due primarily to recurrent plague in Florence starting in mid-14th century (arrived in 1348, re-appears 10 more times over the next 150 years) Families were unable to manage the wealthy estates of their minor relatives, who had inherited considerable assets upon the death of their benefactors. Families asked the state to take over. When Office of Orphans took on the management of a minor’s estate, a packet of documents was created to record actions taken on the minor’s behalf.
 
