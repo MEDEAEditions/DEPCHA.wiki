@@ -6,7 +6,7 @@
 # [MARPROF](http://marprof.univ-paris1.fr/) 
 
 
-# George Washington Financial Papers
+# [George Washington Financial Papers](http://financial.gwpapers.org/)
 
 The digital edition of the George Washington Financial Papers (1748-1799) aims to make the business and budget files of US President George Washington accessible.
 
@@ -22,7 +22,7 @@ Accounts of Thos W. Ward Ltd from June 1934
 * Sheffield, England
 * English
 
-# The Tax Rolls of Medieval Paris
+# [The Tax Rolls of Medieval Paris](https://taxrolls.github.io/html/)
 
 The Tax Rolls of Medieval Paris is a TEI (Text Encoding Initiative)-based digital edition of the seven extant tax rolls from the tailles levied on the city of Paris by Philip the Fair between 1292 and 1313. These documents provide a wealth of information about the individual people, demographics, and history of the city.
 
@@ -40,13 +40,13 @@ The Wheaton Family Papers include several books covering the period from 1828 to
 * Norton, Massachusetts, USA
 * English
 
-# Cameron Family Papers (1757-1978)
+# [Cameron Family Papers (1757-1978)](https://fromthepage.com/unclibraries/00133-cameron)
 
 ## "Slave"-Ledger
 
 * [https://docs.google.com/spreadsheets/d/17ty3I0GELAK7Km2TuOQIhF6dyAEqti_QVAzE_6uWT68/edit#gid=0](https://docs.google.com/spreadsheets/d/17ty3I0GELAK7Km2TuOQIhF6dyAEqti_QVAzE_6uWT68/edit#gid=0)
 
-* Stagville Store, "Complex plantage empire"
+* Stagville Store, "complex plantage empire"
 * Daybooks with records of individual purchasers and seller
 * Relevant to research: bought and sold commodities
 * simple workflow that (student work)
