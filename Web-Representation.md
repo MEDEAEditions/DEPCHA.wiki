@@ -6,7 +6,7 @@
 
 # Data View
 
-## [Data View Context](http://glossa.uni-graz.at/archive/objects/context:depcha.washington/methods/sdef:Context/get?mode=dataview)
+## Data View Context
 
 Aggregates all data that exists in all objects that are assigned to a context.
 
@@ -25,11 +25,11 @@ Aggregates all data that exists in all objects that are assigned to a context.
 
 Aggregates all data that exists in a single object.
 
-#  [Source View](http://glossa.uni-graz.at/context:depcha.washington)
+#  Source View
 
 Represents all objects that are assigned to a context.
 
-# [Edition View](http://glossa.uni-graz.at/o:depcha.washington.27)
+# Edition View
 
 Represents the TEI/XML of an object.
 
