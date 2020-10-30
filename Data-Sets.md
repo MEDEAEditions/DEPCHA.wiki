@@ -1,9 +1,43 @@
 ### Table of Contents  
 [](#)  
 
+# Diary of Jeremiah White Graves
+
+# Marprof
+
 # George Washington Financial Papers
 
+The digital edition of the George Washington Financial Papers (1748-1799) aims to make the business and budget files of US President George Washington accessible.
+
+* 1748-1799
+* USA
+* English
+
+# Thos. W. Ward Disbursement Ledger
+
+Accounts of Thos W. Ward Ltd from June 1934
+
+* 1934
+* Sheffield, England
+* English
+
+# The Tax Rolls of Medieval Paris
+
+The Tax Rolls of Medieval Paris is a TEI (Text Encoding Initiative)-based digital edition of the seven extant tax rolls from the tailles levied on the city of Paris by Philip the Fair between 1292 and 1313. These documents provide a wealth of information about the individual people, demographics, and history of the city.
+
+* 1292-1313
+* Paris, France
+* French
+
 # City Accounts of Leuven
+
+# Wheaton Family Papers
+
+The Wheaton Family Papers include several books covering the period from 1828 to 1859, including the financial transactions of Laban Morey Wheaton, a business owner of a dry goods store in Norton, Massachusetts in the United States of America.
+
+* 1827-1859  
+* Norton, Massachusetts, USA
+* English
 
 # Cameron Family Papers (1757-1978)
 
@@ -19,4 +53,10 @@
 * Download → statistical analyses, InfoVis, local/family history
 * learn something about the 
 
-# EDITING WEALTHY ORPHANS’ ACCOUNTS FROM RENAISSANCE FLORENCE
+# "Orphan Accounts
+
+The collection of inventories produced by an office of the Florentine state, called the Magistrati dei Pupilli. This office created in the late 14th century at the request of Florentine families. Due primarily to recurrent plague in Florence starting in mid-14th century (arrived in 1348, re-appears 10 more times over the next 150 years) Families were unable to manage the wealthy estates of their minor relatives, who had inherited considerable assets upon the death of their benefactors. Families asked the state to take over. When Office of Orphans took on the management of a minor’s estate, a packet of documents was created to record actions taken on the minor’s behalf.
+
+* 14th century
+* Florence, Italy
+* Italian
