@@ -39,7 +39,16 @@
 
 * standard table view
 * chronological view 
+* ?
 * accounting books 
 
- 
+### Online Census 1211-1499  Digital Edition
+
+* Daniele Fusi 
+* legacy data - excel spreadsheet
+* SQL-DB
+* [Prototyp Web App](http://penia.cophilab.ilc.cnr.it/#/acts)
+
+# [Datini-Archiv](http://datini.archiviodistato.prato.it/en/) 
+
 
