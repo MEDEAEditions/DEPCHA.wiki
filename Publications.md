@@ -1,1 +1,0 @@
-* [Pollin C.: Digital Edition Publishing Cooperative for Historical Accounts and the Bookkeeping Ontology. In: Proceedings of the Doctoral Symposium on Research on OnlineDatabases in History (RODBH 2019) Leipzig. 2019.](http://ceur-ws.org/Vol-2532/paper1.pdf)
