@@ -47,7 +47,7 @@
 * Daniele Fusi 
 * legacy data - excel spreadsheet
 * SQL-DB
-* [Prototyp Web App](https://penia.cophilab.ilc.cnr.it/#/acts)
+* [Prototyp Web App](http://penia.cophilab.ilc.cnr.it/#/acts)
 
 # [Datini-Archiv](http://datini.archiviodistato.prato.it/en/) 
 
