@@ -63,6 +63,18 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
 * bk:commodity sets a reference to all bk:EconomicGood that are transferred in a specific bk:Dataset bk:subDataSet/bk:DataSet
   * ToDo add another bk:subDataSet/bk:DataSet inside to aggregate all bk:EconomicGoods for each bk:Between and each bk:when ? 
 
+### om:Unit   
+```
+<om:Unit rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#dollar">
+  <rdfs:label>dollar</rdfs:label>
+</om:Unit>
+<om:Unit rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#unit.1">
+  <rdfs:label>bushels</rdfs:label>
+</om:Unit>
+
+```
+* `tei:unitDecl/tei:unitDef` is mapped to [Ontology of Units of Measure](http://www.ontology-of-units-of-measure.org/resource/om-2/) 
+* represent the information about region, date and context necessary to understand a unit.
 
 ## Concepts to add and implement
 
