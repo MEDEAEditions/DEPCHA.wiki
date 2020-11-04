@@ -57,13 +57,57 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
   bk:income "5.5" ;
   bk:expense "0" ;
   bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#unit_dollars> .
-
 ```
 * you can select all bk:subDataSet/bk:DataSet via bk:between/URI: to get all income and expense of a bk:Between
 * bk:commodity sets a reference to all bk:EconomicGood that are transferred in a specific bk:Dataset bk:subDataSet/bk:DataSet
   * ToDo add another bk:subDataSet/bk:DataSet inside to aggregate all bk:EconomicGoods for each bk:Between and each bk:when ? 
 
-### om:Unit   
+### skos:Concept
+
+* Used to define taxonomies for bk:EconomicGood.
+* `tei:taxonomy[@ana='bk:Taxonomy']` is mapped to [SKOS](http://www.w3.org/2004/02/skos/core#) 
+
+```
+<skos:Concept rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12">
+    <skos:inScheme rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#"/>
+    <skos:narrower rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12.1"/>
+    <skos:narrower rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12.2"/>
+    <skos:narrower rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12.3"/>
+    <skos:narrower rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12.4"/>
+    <skos:prefLabel>meat</skos:prefLabel>
+    <skos:relatedMatch rdf:resource="wd:Q10990"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12.1">
+    <skos:inScheme rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#"/>
+    <skos:broader rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12"/>
+    <skos:prefLabel>beef</skos:prefLabel>
+    <skos:relatedMatch rdf:resource="wd:Q192628"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12.2">
+    <skos:inScheme rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#"/>
+    <skos:broader rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12"/>
+    <skos:prefLabel>pork</skos:prefLabel>
+    <skos:relatedMatch rdf:resource="wd:Q191768"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12.3">
+    <skos:inScheme rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#"/>
+    <skos:broader rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12"/>
+    <skos:prefLabel>salt beef</skos:prefLabel>
+    <skos:relatedMatch rdf:resource="wd:Q1682434"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12.4">
+    <skos:inScheme rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#"/>
+    <skos:broader rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.12"/>
+    <skos:prefLabel>turkeys</skos:prefLabel>
+    <skos:relatedMatch rdf:resource="wd:Q4200953"/>
+  </skos:Concept>
+```
+### om:Unit 
+
+* represent the information about region, date and context necessary to understand a unit.
+* `tei:unitDecl[ana='bk:Taxonomy']/tei:unitDef` is mapped to [Ontology of Units of Measure](http://www.ontology-of-units-of-measure.org/resource/om-2/) 
+  * ToDo: @ana ?
+
 ```
 <om:Unit rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#dollar">
   <rdfs:label>dollar</rdfs:label>
@@ -73,8 +117,7 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
 </om:Unit>
 
 ```
-* `tei:unitDecl/tei:unitDef` is mapped to [Ontology of Units of Measure](http://www.ontology-of-units-of-measure.org/resource/om-2/) 
-* represent the information about region, date and context necessary to understand a unit.
+
 
 ## Concepts to add and implement
 
