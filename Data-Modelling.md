@@ -72,15 +72,19 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
     <bk:unit>dollar</bk:unit>
     <bk:subDataSet>
       <bk:DataSet rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255">
+        <bk:between rdf:resource="https://gams.uni-graz.at/context:depcha.wheaton#pers_WCDH255"/>
         <bk:name>Asa Danforth</bk:name>
         <bk:income>10</bk:income>
         <bk:expense>0</bk:expense>
         <bk:unit>dollar</bk:unit>
+        <bk:commodity rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.6.1"/>
+        <bk:commodity rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.6.2"/>
       </bk:DataSet>
     </bk:subDataSet>
     <bk:subDataSet>
       <bk:DataSet rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH276">
-        <bk:name>Derius Drake</bk:name>
+        <bk:between rdf:resource="https://gams.uni-graz.at/context:depcha.wheaton#pers_WCDH276"/>
+        <bk:nameDerius Drake</bk:name>
         <bk:income>5.5</bk:income>
         <bk:expense>0</bk:expense>
         <bk:unit>dollar</bk:unit>
@@ -88,3 +92,7 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
     </bk:subDataSet>
   </bk:DataSet>
 ```
+
+* you can select all bk:subDataSet/bk:DataSet via bk:between/URI: to get all income and expense of a bk:Between
+* bk:commodity sets a reference to all bk:EconomicGood that are transferred in a specific bk:Dataset bk:subDataSet/bk:DataSet
+  * ToDo add another bk:subDataSet/bk:DataSet inside to aggregate all bk:EconomicGoods for each bk:Between and each bk:when ? 
