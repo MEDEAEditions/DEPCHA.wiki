@@ -46,7 +46,7 @@
   <bk:commodity>work</bk:commodity>
 </bk:Service>
 ```
-## bk:sumtotal
+## bk:SumTotal
 
 * Sum in the source
 
