@@ -38,6 +38,40 @@
 </bk:Service>
 ```
 
+## bk:Service
+```
+<bk:Service rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#E277M1">
+  <bk:unit>hours</bk:unit>
+  <bk:quantity>2</bk:quantity>
+  <bk:commodity>work</bk:commodity>
+</bk:Service>
+```
+## bk:sumtotal
+
+* Sum in the source
+
+```
+<rdf:RDF xml:lang="en" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:gams="https://gams.uni-graz.at/o:gams-ontology#"
+    xmlns:bk="https://gams.uni-graz.at/o:depcha.bookkeeping#">
+    <bk:Sum rdf:about="https://gams.uni-graz.at/o:depcha.leuven.1438#S0">
+        <bk:when>1438-08-01</bk:when>
+        <bk:from rdf:resource="https://gams.uni-graz.at/o:depcha.leuven.1438assize"/>
+        <bk:to rdf:resource="https://gams.uni-graz.at/o:depcha.leuven.1438leuven"/>
+        <bk:consistsOf>
+            <bk:Money rdf:about="https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1">
+                <bk:quantity> 1459 </bk:quantity>
+                <bk:unit> gulders </bk:unit>
+            </bk:Money>
+        </bk:consistsOf>
+        <bk:entry> su(mma) van dat die rentmeest(er)s ontfaen hebben vand(er) stat vercocht
+            ass(izen) bi(n)ne(n) den yersten q(ua)rt jaers compt op xiii[c] lxix guld(en) rijn(sch)
+            xxiii(½) pl(acken) stuc te liii pl(acken) get(eld)
+        </bk:entry>
+    </bk:Sum>
+</rdf:RDF>
+```
+
 ## "Backend Concepts"
 
 ## bk:Transaction
