@@ -61,4 +61,30 @@ The class `bk:DataSet` contains aggregated data of a RDF file. Aggregated data i
 * `bk:expense`:
 * `bk:unit`: the main currency from which all sub-currencies can be derived on the basis of information in teiHeader or JSON input file.
 
-Further `bk:DataSet` contains the information which bk:Between are connected t
+Further `bk:DataSet` contains the information which `bk:Between` are connected to it, including with specific `bk:income` or/and `bk:expense` and its connected `bk:EconomicGood`
+
+```
+  <bk:DataSet rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#1828">
+    <bk:date>1828</bk:date>
+    <gams:isMemberOfCollection rdf:resource="https://gams.uni-graz.at/context:depcha.wheaton"/>
+    <bk:income>330</bk:income>
+    <bk:expense>0</bk:expense>
+    <bk:unit>dollar</bk:unit>
+    <bk:subDataSet>
+      <bk:DataSet rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255">
+        <bk:name>Asa Danforth</bk:name>
+        <bk:income>10</bk:income>
+        <bk:expense>0</bk:expense>
+        <bk:unit>dollar</bk:unit>
+      </bk:DataSet>
+    </bk:subDataSet>
+    <bk:subDataSet>
+      <bk:DataSet rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH276">
+        <bk:name>Derius Drake</bk:name>
+        <bk:income>5.5</bk:income>
+        <bk:expense>0</bk:expense>
+        <bk:unit>dollar</bk:unit>
+      </bk:DataSet>
+    </bk:subDataSet>
+  </bk:DataSet>
+```
