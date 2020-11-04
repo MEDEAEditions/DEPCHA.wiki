@@ -49,11 +49,10 @@
   bk:when "1438-08-01" ;
   bk:from <https://gams.uni-graz.at/o:depcha.leuven.1438assize> ;
   bk:to <https://gams.uni-graz.at/o:depcha.leuven.1438leuven> ;
-  ns0:consistsOf <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1> ;
-  ns0:entry """ su(mma) van dat die rentmeest(er)s ontfaen hebben vand(er) stat vercocht
+  bk:consistsOf <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1> ;
+  ns0:entry "su(mma) van dat die rentmeest(er)s ontfaen hebben vand(er) stat vercocht
             ass(izen) bi(n)ne(n) den yersten q(ua)rt jaers compt op xiii[c] lxix guld(en) rijn(sch)
-            xxiii(½) pl(acken) stuc te liii pl(acken) get(eld)
-        """ .
+            xxiii(½) pl(acken) stuc te liii pl(acken) get(eld)".
 
 <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1>
   a bk:Money ;
