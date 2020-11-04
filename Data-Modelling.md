@@ -6,9 +6,71 @@
 
 ## "Frontend Concepts"
 
-"Frontend Concepts" comprises all concepts an editor is confronted if he/she wants to annotate a document according to the Bookkeeping-Ontology. The "Backend Concepts" are extending it in that way that they store information that can be deducted from the annotation (like bk:DataSet as an aggregation of data)  
+"Frontend Concepts" comprises all concepts an editor is confronted if he/she wants to annotate a document according to the Bookkeeping-Ontology. The "Backend Concepts" are extending it in that way that they store information that can be deducted from the annotation (like bk:DataSet as an aggregation of data). So these concepts are represented e.g. by a `@ana` annotation   
+
+## bk:Money
+```
+<bk:Money rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M21">
+  <bk:unit>dollars</bk:unit>
+  <bk:quantity>1</bk:quantity>
+</bk:Money>
+<bk:Money rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M22">
+  <bk:unit>cents</bk:unit>
+  <bk:quantity>50</bk:quantity>
+</bk:Money>
+```
+
+## bk:Commodity
+```
+<bk:Commodity rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M1">
+  <bk:unit>count</bk:unit>
+  <bk:quantity>1</bk:quantity>
+  <bk:commodity>hat</bk:commodity>
+</bk:Commodity>
+```
+
+## bk:Service
+```
+<bk:Service rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#E277M1">
+  <bk:unit>hours</bk:unit>
+  <bk:quantity>2</bk:quantity>
+  <bk:commodity>work</bk:commodity>
+</bk:Service>
+```
 
 ## "Backend Concepts"
+
+## bk:Transaction
+```
+<bk:Transaction rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#T692">
+  <bk:consistsOf rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#T692T1"/>
+  <bk:consistsOf rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#T692T2"/>
+  <bk:when>1833-11-02</bk:when>
+  <bk:status>343</bk:status>
+  <bk:entry>343 To a hat 9/ 1 50</bk:entry>
+  <gams:isMemberOfCollection rdf:resource="https://gams.uni-graz.at/context:depcha.wheaton"/>
+  <gams:isPartofTEI rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1"/>
+  <gams:textualContent>343 To a hat 9/ 1 50 1 count hat 1 dollars #work 1x 3/4 day#Thomas Carpenter</gams:textualContent>
+</bk:Transaction>
+```
+
+## bk:Transfer
+```
+<bk:Transfer rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#T692T1">
+  <bk:transfers rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M1"/>
+  <bk:from rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002"/>
+  <bk:to rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH221"/>
+</bk:Transfer>
+<bk:Transfer rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#T692T2">
+  <bk:transfers rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M21"/>
+  <bk:transfers rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M22"/>
+  <bk:from rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH221"/>
+  <bk:to rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002"/>
+</bk:Transfer>
+```
+
+
+
 
 ### bk:DataSet
 
