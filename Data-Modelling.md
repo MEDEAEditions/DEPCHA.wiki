@@ -1,7 +1,8 @@
 ### Table of Contents  
 [How to Bookkeep](#HowtoBookkeep)  
 
-# [BK-Ontology (https://gams.uni-graz.at/o:depcha.bookkeeping)](gams.uni-graz.at/o:depcha.bookkeeping)
+# [BK-Ontology](gams.uni-graz.at/o:depcha.bookkeeping)
+* [https://gams.uni-graz.at/o:depcha.bookkeeping](https://gams.uni-graz.at/o:depcha.bookkeeping) 
 
 ## "Frontend Concepts"
 
