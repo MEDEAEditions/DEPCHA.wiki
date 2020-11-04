@@ -62,6 +62,64 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
 * bk:commodity sets a reference to all bk:EconomicGood that are transferred in a specific bk:Dataset bk:subDataSet/bk:DataSet
   * ToDo add another bk:subDataSet/bk:DataSet inside to aggregate all bk:EconomicGoods for each bk:Between and each bk:when ? 
 
+### bk:Between
+
+* Used to store infomration about the bk:Between.
+* `tei:/particDesc/tei:listPerson[@ana='bk:Between']` is mapped to FOAF and other vocabularies ?
+  * or [@ana='bk:Taxonomy']?
+
+```
+<person xml:id="pers_WCDH002">
+            <persName>
+              <forename type="first">Laban</forename>
+              <forename type="middle">Morey</forename>
+              <surname>Wheaton</surname>
+              <addName>Husband</addName>
+              <addName>Husb.</addName>
+            </persName>
+            <birth when="1796-09-14">
+              <placeName>
+                <settlement>Norton</settlement>
+                <region>Massachusetts</region>
+              </placeName>
+            </birth>
+            <sex value="1"/>
+            <education>
+              <orgName notAfter="1817" ref="#org_WCDH4">Brown University</orgName>
+            </education>
+            <education>read law</education>
+            <faith>Congregational</faith>
+            <state notBefore="1829-06-25" type="married"/>
+            <occupation>
+              <roleName>Postmaster</roleName>
+            </occupation>
+            <affiliation>
+              <roleName>Representative <orgName ref="#org_WCDH5">Massachusetts General
+                  Court</orgName>
+              </roleName>
+            </affiliation>
+            <occupation>
+              <roleName>Member <orgName ref="#org_WCDH6">Massachusetts Governor&apos;s
+                  Council</orgName>
+              </roleName>
+            </occupation>
+            <affiliation>
+              <roleName>Trustee</roleName>
+              <orgName ref="#org_WCDH7">State Industrial School for Girls</orgName>
+            </affiliation>
+            <death when="1865"/>
+          </person>
+```
+
+```
+  <bk:Between rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002">
+    <bk:name>Wheaton, Laban Morey</bk:name>
+    <foaf:firstName>Laban Morey</foaf:firstName>
+    <foaf:familyName>Wheaton</foaf:familyName>
+    <t:occupation>Postmaster Member</t:occupation>
+    <foaf:gender>male</foaf:gender>
+  </bk:Between>
+```
 ### skos:Concept
 
 * Used to define taxonomies for bk:EconomicGood.
