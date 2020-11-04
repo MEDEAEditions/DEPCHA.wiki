@@ -38,14 +38,6 @@
 </bk:Service>
 ```
 
-## bk:Service
-```
-<bk:Service rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#E277M1">
-  <bk:unit>hours</bk:unit>
-  <bk:quantity>2</bk:quantity>
-  <bk:commodity>work</bk:commodity>
-</bk:Service>
-```
 ## bk:SumTotal
 
 * Sum in the source
