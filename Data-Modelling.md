@@ -31,33 +31,33 @@ The class `bk:DataSet` contains aggregated data of a RDF file. Aggregated data i
 Further `bk:DataSet` contains the information which `bk:Between` are connected to it, including with specific `bk:income` or/and `bk:expense` and its connected `bk:EconomicGood`
 
 ```
-  <bk:DataSet rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#1828">
-    <bk:date>1828</bk:date>
-    <gams:isMemberOfCollection rdf:resource="https://gams.uni-graz.at/context:depcha.wheaton"/>
-    <bk:income>330</bk:income>
-    <bk:expense>0</bk:expense>
-    <bk:unit>dollar</bk:unit>
-    <bk:subDataSet>
-      <bk:DataSet rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255">
-        <bk:between rdf:resource="https://gams.uni-graz.at/context:depcha.wheaton#pers_WCDH255"/>
-        <bk:name>Asa Danforth</bk:name>
-        <bk:income>10</bk:income>
-        <bk:expense>0</bk:expense>
-        <bk:unit>dollar</bk:unit>
-        <bk:commodity rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.6.1"/>
-        <bk:commodity rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.6.2"/>
-      </bk:DataSet>
-    </bk:subDataSet>
-    <bk:subDataSet>
-      <bk:DataSet rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH276">
-        <bk:between rdf:resource="https://gams.uni-graz.at/context:depcha.wheaton#pers_WCDH276"/>
-        <bk:nameDerius Drake</bk:name>
-        <bk:income>5.5</bk:income>
-        <bk:expense>0</bk:expense>
-        <bk:unit>dollar</bk:unit>
-      </bk:DataSet>
-    </bk:subDataSet>
-  </bk:DataSet>
+@prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+@prefix ns1: <https://gams.uni-graz.at/o:gams-ontology#> .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#1828>
+  a <https://gams.uni-graz.at/o:depcha.bookkeeping#DataSet> ;
+  bk:date "1828" ;
+  ns1:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
+  bk:income "330" ;
+  bk:expense "0" ;
+  bk:unit "dollar" ;
+  bk:subDataSet <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255>, <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH276> .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255>
+  a ns0:DataSet ;
+  bk:between <https://gams.uni-graz.at/context:depcha.wheaton#pers_WCDH255> ;
+  bk:income "10" ;
+  bk:expense "0" ;
+  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#unit_dollars> ;
+  bk:commodity <https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.6.1>, <https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.6.2> .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH276>
+  a bk:DataSet ;
+  bk:between <https://gams.uni-graz.at/context:depcha.wheaton#pers_WCDH276> ;
+  bk:income "5.5" ;
+  bk:expense "0" ;
+  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#unit_dollars> .
+
 ```
 * you can select all bk:subDataSet/bk:DataSet via bk:between/URI: to get all income and expense of a bk:Between
 * bk:commodity sets a reference to all bk:EconomicGood that are transferred in a specific bk:Dataset bk:subDataSet/bk:DataSet
