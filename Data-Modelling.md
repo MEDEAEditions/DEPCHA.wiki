@@ -32,19 +32,19 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
 
 ```
 @prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
-@prefix ns1: <https://gams.uni-graz.at/o:gams-ontology#> .
+@prefix gams: <https://gams.uni-graz.at/o:gams-ontology#> .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#1828>
-  a <https://gams.uni-graz.at/o:depcha.bookkeeping#DataSet> ;
+  a bk:DataSet ;
   bk:date "1828" ;
-  ns1:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
+  gams:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
   bk:income "330" ;
   bk:expense "0" ;
   bk:unit "dollar" ;
   bk:subDataSet <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255>, <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH276> .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255>
-  a ns0:DataSet ;
+  a bk:DataSet ;
   bk:between <https://gams.uni-graz.at/context:depcha.wheaton#pers_WCDH255> ;
   bk:income "10" ;
   bk:expense "0" ;
