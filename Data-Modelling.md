@@ -1,7 +1,7 @@
 ### Table of Contents  
 
 * [BK-Ontology](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#bk-ontology) 
-* "Frontend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#frontend-concepts) 
+* ["Frontend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#frontend-concepts) 
 * ["Backend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#backend-concepts) 
   
   
