@@ -1,9 +1,11 @@
 ### Table of Contents  
+
 [BK-Ontology](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#bk-ontology) 
 ["Frontend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#frontend-concepts) 
 ["Backend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#backend-concepts) 
 
 # [BK-Ontology](gams.uni-graz.at/o:depcha.bookkeeping)
+
 * [https://gams.uni-graz.at/o:depcha.bookkeeping](https://gams.uni-graz.at/o:depcha.bookkeeping) 
 
 ## "Frontend Concepts"
@@ -11,33 +13,46 @@
 "Frontend Concepts" comprises all concepts an editor is confronted if he/she wants to annotate a document according to the Bookkeeping-Ontology. The "Backend Concepts" are extending it in that way that they store information that can be deducted from the annotation (like bk:DataSet as an aggregation of data). So these concepts are represented e.g. by a `@ana` annotation   
 
 ## bk:Money
+
 ```
-<bk:Money rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M21">
-  <bk:unit>dollars</bk:unit>
-  <bk:quantity>1</bk:quantity>
-</bk:Money>
-<bk:Money rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M22">
-  <bk:unit>cents</bk:unit>
-  <bk:quantity>50</bk:quantity>
-</bk:Money>
+@prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#E692M21>
+  a <https://gams.uni-graz.at/o:depcha.bookkeeping#Money> ;
+  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#dollar> ;
+  bk:quantity "1" .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#E692M22>
+  a bk:Money ;
+  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#cent> ;
+  bk:quantity "50" .
 ```
 
 ## bk:Commodity
+
 ```
-<bk:Commodity rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M1">
-  <bk:unit>count</bk:unit>
-  <bk:quantity>1</bk:quantity>
-  <bk:commodity>hat</bk:commodity>
-</bk:Commodity>
+@prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#E692M1>
+  a <https://gams.uni-graz.at/o:depcha.bookkeeping#Commodity> ;
+  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#count> ;
+  bk:quantity "1" ;
+  bk:commodity "hat" .
 ```
 
 ## bk:Service
+
+* bk:spentTime ?
+* bk:typeOfWork ?
+
 ```
-<bk:Service rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#E277M1">
-  <bk:unit>hours</bk:unit>
-  <bk:quantity>2</bk:quantity>
-  <bk:commodity>work</bk:commodity>
-</bk:Service>
+@prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#E277M1>
+  a <https://gams.uni-graz.at/o:depcha.bookkeeping#Service> ;
+  bk:unit "hours" ;
+  bk:quantity "2" ;
+  bk:commodity "work" .
 ```
 
 ## bk:SumTotal
@@ -52,20 +67,21 @@
   bk:from <https://gams.uni-graz.at/o:depcha.leuven.1438assize> ;
   bk:to <https://gams.uni-graz.at/o:depcha.leuven.1438leuven> ;
   bk:consistsOf <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1> ;
-  ns0:entry "su(mma) van dat die rentmeest(er)s ontfaen hebben vand(er) stat vercocht
+  bk:entry "su(mma) van dat die rentmeest(er)s ontfaen hebben vand(er) stat vercocht
             ass(izen) bi(n)ne(n) den yersten q(ua)rt jaers compt op xiii[c] lxix guld(en) rijn(sch)
             xxiii(½) pl(acken) stuc te liii pl(acken) get(eld)".
 
 <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1>
   a bk:Money ;
   bk:quantity "1459" ;
-  bk:unit "gulders" .
+  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#gulders> .
 
 ```
 
 ## "Backend Concepts"
 
 ## bk:Transaction
+
 ```
 @prefix ns0: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
 @prefix ns1: <https://gams.uni-graz.at/o:gams-ontology#> .
@@ -82,6 +98,7 @@
 ```
 
 ## bk:Transfer
+
 ```
 @prefix ns0: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
 
@@ -101,19 +118,20 @@
 ### bk:DataSet
 
 The class `bk:DataSet` contains aggregated data of a RDF file. Aggregated data is needed for visualizing data. If you want to create a barchart you need the sums of all `bk:Transaction` for a specific `bk:when`.
+
 ```
-@prefix ns0: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+@prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
 @prefix ns1: <https://gams.uni-graz.at/o:gams-ontology#> .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#1828>
   a <https://gams.uni-graz.at/o:depcha.bookkeeping#DataSet> ;
-  ns0:date "1828" ;
+  bk:date "1828" ;
   ns1:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
-  ns0:income "330" ;
-  ns0:expense "0" ;
-  ns0:unit "dollar" .
-
+  bk:income "330" ;
+  bk:expense "0" ;
+  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#dollar> .
 ```
+
 * `bk:date`: year of the bk:DataSet
 * `gams:isMemberOfCollection`: reference to the RDF file
 * `bk:income`:
@@ -148,8 +166,9 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
   bk:between <https://gams.uni-graz.at/context:depcha.wheaton#pers_WCDH276> ;
   bk:income "5.5" ;
   bk:expense "0" ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#unit_dollars> .
+  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#dollar> .
 ```
+
 * you can select all bk:subDataSet/bk:DataSet via bk:between/URI: to get all income and expense of a bk:Between
 * bk:commodity sets a reference to all bk:EconomicGood that are transferred in a specific bk:Dataset bk:subDataSet/bk:DataSet
   * ToDo add another bk:subDataSet/bk:DataSet inside to aggregate all bk:EconomicGoods for each bk:Between and each bk:when ? 
@@ -212,6 +231,7 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
     <foaf:gender>male</foaf:gender>
   </bk:Between>
 ```
+
 ### skos:Concept
 
 * Used to define taxonomies for bk:EconomicGood.
@@ -252,6 +272,7 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
     <skos:relatedMatch rdf:resource="wd:Q4200953"/>
   </skos:Concept>
 ```
+
 ### om:Unit 
 
 * represent the information about region, date and context necessary to understand a unit.
@@ -265,7 +286,6 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
 <om:Unit rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#unit.1">
   <rdfs:label>bushels</rdfs:label>
 </om:Unit>
-
 ```
 
 
