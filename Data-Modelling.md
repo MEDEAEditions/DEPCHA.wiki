@@ -1,5 +1,7 @@
 ### Table of Contents  
-[How to Bookkeep](#HowtoBookkeep)  
+[BK-Ontology](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#bk-ontology) 
+["Frontend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#frontend-concepts) 
+["Backend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#backend-concepts) 
 
 # [BK-Ontology](gams.uni-graz.at/o:depcha.bookkeeping)
 * [https://gams.uni-graz.at/o:depcha.bookkeeping](https://gams.uni-graz.at/o:depcha.bookkeeping) 
@@ -65,47 +67,52 @@
 
 ## bk:Transaction
 ```
-<bk:Transaction rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#T692">
-  <bk:consistsOf rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#T692T1"/>
-  <bk:consistsOf rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#T692T2"/>
-  <bk:when>1833-11-02</bk:when>
-  <bk:status>343</bk:status>
-  <bk:entry>343 To a hat 9/ 1 50</bk:entry>
-  <gams:isMemberOfCollection rdf:resource="https://gams.uni-graz.at/context:depcha.wheaton"/>
-  <gams:isPartofTEI rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1"/>
-  <gams:textualContent>343 To a hat 9/ 1 50 1 count hat 1 dollars #work 1x 3/4 day#Thomas Carpenter</gams:textualContent>
-</bk:Transaction>
+@prefix ns0: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+@prefix ns1: <https://gams.uni-graz.at/o:gams-ontology#> .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#T692>
+  a <https://gams.uni-graz.at/o:depcha.bookkeeping#Transaction> ;
+  ns0:consistsOf <https://gams.uni-graz.at/o:depcha.wheaton.1#T692T1>, <https://gams.uni-graz.at/o:depcha.wheaton.1#T692T2> ;
+  ns0:when "1833-11-02" ;
+  ns0:status "343" ;
+  ns0:entry "343 To a hat 9/ 1 50" ;
+  ns1:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
+  ns1:isPartofTEI <https://gams.uni-graz.at/o:depcha.wheaton.1> ;
+  ns1:textualContent "343 To a hat 9/ 1 50 1 count hat 1 dollars #work 1x 3/4 day#Thomas Carpenter" .
 ```
 
 ## bk:Transfer
 ```
-<bk:Transfer rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#T692T1">
-  <bk:transfers rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M1"/>
-  <bk:from rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002"/>
-  <bk:to rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH221"/>
-</bk:Transfer>
-<bk:Transfer rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#T692T2">
-  <bk:transfers rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M21"/>
-  <bk:transfers rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#E692M22"/>
-  <bk:from rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH221"/>
-  <bk:to rdf:resource="https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002"/>
-</bk:Transfer>
+@prefix ns0: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#T692T1>
+  a <https://gams.uni-graz.at/o:depcha.bookkeeping#Transfer> ;
+  ns0:transfers <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M1> ;
+  ns0:from <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002> ;
+  ns0:to <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH221> .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#T692T2>
+  a ns0:Transfer ;
+  ns0:transfers <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M21>, <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M22> ;
+  ns0:from <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH221> ;
+  ns0:to <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002> .
 ```
-
-
-
 
 ### bk:DataSet
 
 The class `bk:DataSet` contains aggregated data of a RDF file. Aggregated data is needed for visualizing data. If you want to create a barchart you need the sums of all `bk:Transaction` for a specific `bk:when`.
 ```
-  <bk:DataSet rdf:about="https://gams.uni-graz.at/o:depcha.wheaton.1#1828">
-    <bk:date>1828</bk:date>
-    <gams:isMemberOfCollection rdf:resource="https://gams.uni-graz.at/context:depcha.wheaton"/>
-    <bk:income>330</bk:income>
-    <bk:expense>0</bk:expense>
-    <bk:unit>dollar</bk:unit>
-  </bk:DataSet>
+@prefix ns0: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+@prefix ns1: <https://gams.uni-graz.at/o:gams-ontology#> .
+
+<https://gams.uni-graz.at/o:depcha.wheaton.1#1828>
+  a <https://gams.uni-graz.at/o:depcha.bookkeeping#DataSet> ;
+  ns0:date "1828" ;
+  ns1:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
+  ns0:income "330" ;
+  ns0:expense "0" ;
+  ns0:unit "dollar" .
+
 ```
 * `bk:date`: year of the bk:DataSet
 * `gams:isMemberOfCollection`: reference to the RDF file
@@ -125,7 +132,7 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
   gams:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
   bk:income "330" ;
   bk:expense "0" ;
-  bk:unit "dollar" ;
+  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#unit_dollars> ;
   bk:subDataSet <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255>, <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH276> .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255>
