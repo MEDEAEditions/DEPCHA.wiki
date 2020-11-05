@@ -1,8 +1,10 @@
 ### Table of Contents  
 
-[BK-Ontology](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#bk-ontology) 
-["Frontend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#frontend-concepts) 
-["Backend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#backend-concepts) 
+* [BK-Ontology](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#bk-ontology) 
+* "Frontend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#frontend-concepts) 
+* ["Backend Concepts"](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#backend-concepts) 
+  
+  
 
 # [BK-Ontology](gams.uni-graz.at/o:depcha.bookkeeping)
 
@@ -19,7 +21,7 @@
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M21>
   a <https://gams.uni-graz.at/o:depcha.bookkeeping#Money> ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#dollar> ;
+  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#count> ;
   bk:quantity "1" .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M22>
@@ -83,15 +85,15 @@
 ## bk:Transaction
 
 ```
-@prefix ns0: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+@prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
 @prefix ns1: <https://gams.uni-graz.at/o:gams-ontology#> .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#T692>
   a <https://gams.uni-graz.at/o:depcha.bookkeeping#Transaction> ;
-  ns0:consistsOf <https://gams.uni-graz.at/o:depcha.wheaton.1#T692T1>, <https://gams.uni-graz.at/o:depcha.wheaton.1#T692T2> ;
-  ns0:when "1833-11-02" ;
-  ns0:status "343" ;
-  ns0:entry "343 To a hat 9/ 1 50" ;
+  bk:consistsOf <https://gams.uni-graz.at/o:depcha.wheaton.1#T692T1>, <https://gams.uni-graz.at/o:depcha.wheaton.1#T692T2> ;
+  bk:when "1833-11-02" ;
+  bk:status "343" ;
+  bk:entry "343 To a hat 9/ 1 50" ;
   ns1:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
   ns1:isPartofTEI <https://gams.uni-graz.at/o:depcha.wheaton.1> ;
   ns1:textualContent "343 To a hat 9/ 1 50 1 count hat 1 dollars #work 1x 3/4 day#Thomas Carpenter" .
@@ -100,19 +102,19 @@
 ## bk:Transfer
 
 ```
-@prefix ns0: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+@prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#T692T1>
   a <https://gams.uni-graz.at/o:depcha.bookkeeping#Transfer> ;
-  ns0:transfers <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M1> ;
-  ns0:from <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002> ;
-  ns0:to <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH221> .
+  bk:transfers <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M1> ;
+  bk:from <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002> ;
+  bk:to <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH221> .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#T692T2>
-  a ns0:Transfer ;
-  ns0:transfers <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M21>, <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M22> ;
-  ns0:from <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH221> ;
-  ns0:to <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002> .
+  a bk:Transfer ;
+  bk:transfers <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M21>, <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M22> ;
+  bk:from <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH221> ;
+  bk:to <https://gams.uni-graz.at/o:depcha.wheaton.1#pers_WCDH002> .
 ```
 
 ### bk:DataSet
