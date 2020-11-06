@@ -66,8 +66,8 @@
 <https://gams.uni-graz.at/o:depcha.leuven.1438#S0>
   a bk:Total ;
   bk:when "1438-08-01" ;
-  bk:from <https://gams.uni-graz.at/o:depcha.leuven.1438assize> ;
-  bk:to <https://gams.uni-graz.at/o:depcha.leuven.1438leuven> ;
+  bk:from <https://gams.uni-graz.at/o:depcha.leuven.1438#assize> ;
+  bk:to <https://gams.uni-graz.at/o:depcha.leuven#leuven> ;
   bk:amount <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1> ;
   bk:entry "su(mma) van dat die rentmeest(er)s ontfaen hebben vand(er) stat vercocht
             ass(izen) bi(n)ne(n) den yersten q(ua)rt jaers compt op xiii[c] lxix guld(en) rijn(sch)
@@ -76,7 +76,7 @@
 <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1>
   a bk:Money ;
   bk:quantity "1459" ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#gulders> .
+  bk:unit <https://gams.uni-graz.at/o:depcha.leuven#gulders> .
 
 ```
 
