@@ -10,7 +10,7 @@
 
 * [https://gams.uni-graz.at/o:depcha.bookkeeping](https://gams.uni-graz.at/o:depcha.bookkeeping) 
 
-## "Frontend Concepts"
+# "Frontend Concepts"
 
 "Frontend Concepts" comprises all concepts an editor is confronted if he/she wants to annotate a document according to the Bookkeeping-Ontology. The "Backend Concepts" are extending it in that way that they store information that can be deducted from the annotation (like bk:DataSet as an aggregation of data). So these concepts are represented e.g. by a `@ana` annotation   
 
@@ -57,18 +57,18 @@
   bk:commodity "work" .
 ```
 
-## bk:SumTotal
+## bk:Total
 
 * Sum in the source
 
 ```
 @prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
 <https://gams.uni-graz.at/o:depcha.leuven.1438#S0>
-  a <bk#SumTotal> ;
+  a bk:Total ;
   bk:when "1438-08-01" ;
   bk:from <https://gams.uni-graz.at/o:depcha.leuven.1438assize> ;
   bk:to <https://gams.uni-graz.at/o:depcha.leuven.1438leuven> ;
-  bk:consistsOf <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1> ;
+  bk:amount <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1> ;
   bk:entry "su(mma) van dat die rentmeest(er)s ontfaen hebben vand(er) stat vercocht
             ass(izen) bi(n)ne(n) den yersten q(ua)rt jaers compt op xiii[c] lxix guld(en) rijn(sch)
             xxiii(½) pl(acken) stuc te liii pl(acken) get(eld)".
@@ -80,23 +80,43 @@
 
 ```
 
-## "Backend Concepts"
+### bk:Account
+
+* `bk:Account rdfs:subClassOf bk:Between`
+* explicitly define an account 
+
+```
+@prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://gams.uni-graz.at/o:depcha.leuven#timmerwerck> 
+  a bk:Account ;
+  bk:name "timmerwerck";
+  skos:narrower <https://gams.uni-graz.at/o:depcha.leuven#buildingWork> .
+
+<https://gams.uni-graz.at/o:depcha.leuven#buildingWork>
+  a bk:Account ;
+  bk:name "timmerwerck".
+```
+
+
+# "Backend Concepts"
 
 ## bk:Transaction
 
 ```
 @prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
-@prefix ns1: <https://gams.uni-graz.at/o:gams-ontology#> .
+@prefix gams: <https://gams.uni-graz.at/o:gams-ontology#> .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#T692>
-  a <https://gams.uni-graz.at/o:depcha.bookkeeping#Transaction> ;
+  a bk:Transaction ;
   bk:consistsOf <https://gams.uni-graz.at/o:depcha.wheaton.1#T692T1>, <https://gams.uni-graz.at/o:depcha.wheaton.1#T692T2> ;
   bk:when "1833-11-02" ;
   bk:status "343" ;
   bk:entry "343 To a hat 9/ 1 50" ;
-  ns1:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
-  ns1:isPartofTEI <https://gams.uni-graz.at/o:depcha.wheaton.1> ;
-  ns1:textualContent "343 To a hat 9/ 1 50 1 count hat 1 dollars #work 1x 3/4 day#Thomas Carpenter" .
+  gams:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
+  gams:isPartofTEI <https://gams.uni-graz.at/o:depcha.wheaton.1> ;
+  gams:textualContent "343 To a hat 9/ 1 50 1 count hat 1 dollars #work 1x 3/4 day#Thomas Carpenter" .
 ```
 
 ## bk:Transfer
@@ -182,10 +202,6 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
   * or [@ana='bk:Taxonomy']?
 
 ```
-#### bk:Account
-
-`bk:Account rdfs:subClassOf bk:Between`
-
 <person xml:id="pers_WCDH002">
             <persName>
               <forename type="first">Laban</forename>
