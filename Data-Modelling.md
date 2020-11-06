@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 ### Table of Contents  
 
 * [BK-Ontology](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling#bk-ontology) 
@@ -21,12 +22,12 @@
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M21>
   a <https://gams.uni-graz.at/o:depcha.bookkeeping#Money> ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#count> ;
+  bk:unit <https://gams.uni-graz.at/context:depcha.wheaton#count> ;
   bk:quantity "1" .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M22>
   a bk:Money ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#cent> ;
+  bk:unit <https://gams.uni-graz.at/context:depcha.wheaton#cent> ;
   bk:quantity "50" .
 ```
 
@@ -37,7 +38,7 @@
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#E692M1>
   a <https://gams.uni-graz.at/o:depcha.bookkeeping#Commodity> ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#count> ;
+  bk:unit <https://gams.uni-graz.at/context:depcha.wheaton#count> ;
   bk:quantity "1" ;
   bk:commodity "hat" .
 ```
@@ -151,7 +152,7 @@ The class `bk:DataSet` contains aggregated data of a RDF file. Aggregated data i
   ns1:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
   bk:income "330" ;
   bk:expense "0" ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#dollar> .
+  bk:unit <https://gams.uni-graz.at/context:depcha.wheaton#dollar> .
 ```
 
 * `bk:date`: year of the bk:DataSet
@@ -172,7 +173,7 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
   gams:isMemberOfCollection <https://gams.uni-graz.at/context:depcha.wheaton> ;
   bk:income "330" ;
   bk:expense "0" ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#unit_dollars> ;
+  bk:unit <https://gams.uni-graz.at/context:depcha.wheaton#unit_dollars> ;
   bk:subDataSet <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255>, <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH276> .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH255>
@@ -180,7 +181,7 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
   bk:between <https://gams.uni-graz.at/context:depcha.wheaton#pers_WCDH255> ;
   bk:income "10" ;
   bk:expense "0" ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#unit_dollars> ;
+  bk:unit <https://gams.uni-graz.at/context:depcha.wheaton#unit_dollars> ;
   bk:commodity <https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.6.1>, <https://gams.uni-graz.at/o:depcha.wheaton.1#commodity.6.2> .
 
 <https://gams.uni-graz.at/o:depcha.wheaton.1#1828_pers_WCDH276>
@@ -188,7 +189,7 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
   bk:between <https://gams.uni-graz.at/context:depcha.wheaton#pers_WCDH276> ;
   bk:income "5.5" ;
   bk:expense "0" ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.wheaton.1#dollar> .
+  bk:unit <https://gams.uni-graz.at/context:depcha.wheaton#dollar> .
 ```
 
 * you can select all bk:subDataSet/bk:DataSet via bk:between/URI: to get all income and expense of a bk:Between
