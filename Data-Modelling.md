@@ -182,6 +182,10 @@ Further `bk:DataSet` contains the information which `bk:Between` are connected t
   * or [@ana='bk:Taxonomy']?
 
 ```
+#### bk:Account
+
+`bk:Account rdfs:subClassOf bk:Between`
+
 <person xml:id="pers_WCDH002">
             <persName>
               <forename type="first">Laban</forename>
