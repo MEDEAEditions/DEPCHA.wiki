@@ -67,7 +67,7 @@
   a bk:Total ;
   bk:when "1438-08-01" ;
   bk:from <https://gams.uni-graz.at/o:depcha.leuven.1438#assize> ;
-  bk:to <https://gams.uni-graz.at/o:depcha.leuven#leuven> ;
+  bk:to <https://gams.uni-graz.at/context:depcha.leuven#leuven> ;
   bk:amount <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1> ;
   bk:entry "su(mma) van dat die rentmeest(er)s ontfaen hebben vand(er) stat vercocht
             ass(izen) bi(n)ne(n) den yersten q(ua)rt jaers compt op xiii[c] lxix guld(en) rijn(sch)
@@ -76,7 +76,7 @@
 <https://gams.uni-graz.at/o:depcha.leuven.1438#S0M1>
   a bk:Money ;
   bk:quantity "1459" ;
-  bk:unit <https://gams.uni-graz.at/o:depcha.leuven#gulders> .
+  bk:unit <https://gams.uni-graz.at/context:depcha.leuven#gulders> .
 
 ```
 
@@ -89,12 +89,12 @@
 @prefix bk: <https://gams.uni-graz.at/o:depcha.bookkeeping#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-<https://gams.uni-graz.at/o:depcha.leuven#timmerwerck> 
+<https://gams.uni-graz.at/context:depcha.leuven#timmerwerck> 
   a bk:Account ;
   bk:name "timmerwerck";
-  skos:narrower <https://gams.uni-graz.at/o:depcha.leuven#buildingWork> .
+  skos:narrower <https://gams.uni-graz.at/context:depcha.leuven#buildingWork> .
 
-<https://gams.uni-graz.at/o:depcha.leuven#buildingWork>
+<https://gams.uni-graz.at/context:depcha.leuven#buildingWork>
   a bk:Account ;
   bk:name "timmerwerck".
 ```
