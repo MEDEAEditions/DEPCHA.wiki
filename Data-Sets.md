@@ -61,3 +61,8 @@ The collection of inventories produced by an office of the Florentine state, cal
 * 14th century
 * Florence, Italy
 * Italian
+
+# Trading Consequences
+
+* [http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus](http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus)
+*[https://github.com/digtrade/digtrade ](https://github.com/digtrade/digtrade )
