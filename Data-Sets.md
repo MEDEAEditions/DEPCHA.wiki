@@ -66,3 +66,10 @@ The collection of inventories produced by an office of the Florentine state, cal
 
 * [http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus](http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus)
 * [https://github.com/digtrade/digtrade ](https://github.com/digtrade/digtrade )
+
+
+# [Die Schatullrechnungen Friedrichs des Großen](https://quellen.perspectivia.net/de/schatullrechnungen/start)
+
+Kommentierte Edition der Stiftung Preußische Schlösser und Gärten Berlin-Brandenburg und des Geheimen Staatsarchivs Preußischer Kulturbesitz in Zusammenarbeit mit dem Research Center Sanssouci (RECS) und perspectivia.net.
+
+# [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](https://actaborussica.bbaw.de/themen/thema2_beispiel3.xql)
