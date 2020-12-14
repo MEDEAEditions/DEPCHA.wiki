@@ -73,3 +73,7 @@ The collection of inventories produced by an office of the Florentine state, cal
 Kommentierte Edition der Stiftung Preußische Schlösser und Gärten Berlin-Brandenburg und des Geheimen Staatsarchivs Preußischer Kulturbesitz in Zusammenarbeit mit dem Research Center Sanssouci (RECS) und perspectivia.net.
 
 # [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](https://actaborussica.bbaw.de/themen/thema2_beispiel3.xql)
+
+# [Schleiermachers Tageskalender 1808–1834](https://schleiermacher-digital.de/tageskalender/detail.xql?id=S0010276&range=02&view=k)
+
+Tageskalender 1808, erarbeitet von Wolfgang Virmond unter Mitarbeit von Holden Kelm. In: schleiermacher digital / Schleiermachers Tageskalender 1808–1834, hg. v. Elisabeth Blumrich, Christiane Hackel, Wolfgang Virmond. Berlin-Brandenburgische Akademie der Wissenschaften, Berlin. URL: https://schleiermacher-digital.de/ediarum_pzwei/projects/schleiermacher/web/tageskalender/detail.xql?id=S0010276&range=02&view=l
