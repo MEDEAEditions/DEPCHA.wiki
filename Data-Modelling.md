@@ -11,6 +11,10 @@
 
 * [https://gams.uni-graz.at/o:depcha.bookkeeping](https://gams.uni-graz.at/o:depcha.bookkeeping) 
 
+## Related Ontologies
+
+* [Financial Regulation Ontology](https://spec.edmcouncil.org/fibo/ müßte man vermutlich neben https://finregont.com/xbrl/) 
+
 # "Frontend Concepts"
 
 "Frontend Concepts" comprises all concepts an editor is confronted if he/she wants to annotate a document according to the Bookkeeping-Ontology. The "Backend Concepts" are extending it in that way that they store information that can be deducted from the annotation (like bk:DataSet as an aggregation of data). So these concepts are represented e.g. by a `@ana` annotation   
