@@ -42,11 +42,15 @@ The Wheaton Family Papers include several books covering the period from 1828 to
 
 # [Cameron Family Papers (1757-1978)](https://fromthepage.com/unclibraries/00133-cameron)
 
-## "Slave"-Ledger
+## [Stagville Accounts](https://fromthepage.com/agbedavies/stagville-accounts)
+
+### [00133_sv0061, Blotter Commencing August 1808](https://fromthepage.com/agbedavies/stagville-accounts/00133-sv0061)
+
+### ["Slave Ledger"](https://fromthepage.com/agbedavies/stagville-accounts/slave-ledger)
 
 * [https://docs.google.com/spreadsheets/d/17ty3I0GELAK7Km2TuOQIhF6dyAEqti_QVAzE_6uWT68/edit#gid=0](https://docs.google.com/spreadsheets/d/17ty3I0GELAK7Km2TuOQIhF6dyAEqti_QVAzE_6uWT68/edit#gid=0)
 
-* Stagville Store, "complex plantage empire"
+* Stagville Store, "complex plant age empire"
 * Daybooks with records of individual purchasers and seller
 * Relevant to research: bought and sold commodities
 * simple workflow that (student work)
