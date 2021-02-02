@@ -1,22 +1,24 @@
 # Table of Contents  
 
-- [Diary of Jeremiah White Graves](#diary-of-jeremiah-white-graves)
-- [Thos. W. Ward Disbursement Ledger](#thos-w-ward-disbursement-ledger)
-- [The Tax Rolls of Medieval Paris](#the-tax-rolls-of-medieval-paris)
-- [Wheaton Family Papers](#wheaton-family-papers)
-  * [Sub-heading](#sub-heading-2)
-- [Cameron Family Papers (1757-1978)](#cameron-family-papers-1757-1978)
-  * [Blotter Commencing August 1808 (00133_sv0061)](#sub-heading-2)
-  * ["Slave Ledger" ](#slave-ledger)
-- ["Orphan Accounts"](#orphan-accounts)
-- [Die Schatullrechnungen Friedrichs des Großen](#orphan-accounts)
-- [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](#orphan-accounts)
-- [Schleiermachers Tageskalender 1808–1834](#orphan-accounts)
-- [Inner Temple Treasurers’, Stewards’, and Butlers’ Accounts ](#orphan-accounts)
-
 This includes an overview of all records that exist in DEPCHA, or that may be of interest.
 
-# DEPCHA
+- [DEPCHA Datasets](#depcha-datasets)
+  * [Diary of Jeremiah White Graves](#diary-of-jeremiah-white-graves)
+  * [Stagville Accounts](#stagville-accounts)
+    + [Blotter Commencing August 1808 (00133_sv0061)](#sub-heading-2)
+    + ["Slave Ledger" ](#slave-ledger)
+  * [Thos. W. Ward Disbursement Ledger](#thos-w-ward-disbursement-ledger)
+  * [The Tax Rolls of Medieval Paris](#the-tax-rolls-of-medieval-paris)
+  * ["Orphan Accounts"](#orphan-accounts)
+  * [Wheaton Family Papers](#wheaton-family-papers)
+
+- [Datasets of interest](#datasets-of-interest)
+  * [Die Schatullrechnungen Friedrichs des Großen](#die-schatullrechnungen-friedrichs-des-großen)
+  * [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](#die-sprache-der-monarchie-genehmigter-etat-der-königlichen-hof-staats-casse-beispiel)
+  * [Inner Temple Treasurers’, Stewards’, and Butlers’ Accounts ](#inner-temple-treasurers-stewards-and-butlers-accounts)
+  * [Schleiermachers Tageskalender 1808–1834](#schleiermachers-tageskalender-18081834)
+
+# DEPCHA Datasets
 
 ## Diary of Jeremiah White Graves
 
@@ -42,27 +44,52 @@ Accounts of Thos W. Ward Ltd from June 1934
 
 The Tax Rolls of Medieval Paris is a TEI (Text Encoding Initiative)-based digital edition of the seven extant tax rolls from the tailles levied on the city of Paris by Philip the Fair between 1292 and 1313. These documents provide a wealth of information about the individual people, demographics, and history of the city.
 
-* 1292-1313
-* Paris, France
-* French
+* Editor: Nathan Daniels
+* Time: 1292-1313
+* Location: Paris, France
+* Language: French
+* Data Origin: XML/TEI + BK-Ontology Annotation
 
 ## City Accounts of Leuven
 
+* Editor: Hadewijch Masure
+* Institution: City Archive Leuven
+* Time:
+* Location: Leuven, Belgium
+* Language: Dutch
+* Data Origin: Transcriptions in Word 
+
 ## Wheaton Family Papers
 
-The Wheaton Family Papers include several books covering the period from 1828 to 1859, including the financial transactions of Laban Morey Wheaton, a business owner of a dry goods store in Norton, Massachusetts in the United States of America.
+The Wheaton Family Papers include several books covering the period from 1828 to 1859, including the financial transactions of Laban Morey Wheaton, a business owner in Norton, Massachusetts in the United States of America.
 
-* 1827-1859  
-* Norton, Massachusetts, USA
-* English
+### Daybook
 
-## [Cameron Family Papers (1757-1978)](https://fromthepage.com/unclibraries/00133-cameron)
+* Editor: Hadewijch Masure
+* Institution: City Archive Leuven
+* Time: 1827-1859 
+* Location: Norton, Massachusetts, USA
+* Language: English
+* Data Origin: XML/TEI + BK-Ontology Annotation 
 
-### [Stagville Accounts](https://fromthepage.com/agbedavies/stagville-accounts)
+## [Stagville Accounts](https://fromthepage.com/agbedavies/stagville-accounts)
 
-#### [Blotter Commencing August 1808 (00133_sv0061)](https://fromthepage.com/agbedavies/stagville-accounts/00133-sv0061)
+### [Blotter Commencing August 1808 (00133_sv0061)](https://fromthepage.com/agbedavies/stagville-accounts/00133-sv0061)
 
-#### ["Slave Ledger"](https://fromthepage.com/agbedavies/stagville-accounts/slave-ledger)
+* Editor: Anna Agbe-Davies, Sara Brumfieled, Ben Brumfieled  
+* Time: August 1808
+* Location: North Carolina, USA
+* Language: English
+* Data Origin: From the Page XML/TEI-Export
+
+### ["Slave Ledger"](https://fromthepage.com/agbedavies/stagville-accounts/slave-ledger)
+
+
+* Editor: Anna Agbe-Davies, Sara Brumfieled, Ben Brumfieled  
+* Time: August 1808
+* Location: North Carolina, USA
+* Language: English
+* Data Origin: From the Page XML/TEI-Export
 
 * [https://docs.google.com/spreadsheets/d/17ty3I0GELAK7Km2TuOQIhF6dyAEqti_QVAzE_6uWT68/edit#gid=0](https://docs.google.com/spreadsheets/d/17ty3I0GELAK7Km2TuOQIhF6dyAEqti_QVAzE_6uWT68/edit#gid=0)
 
