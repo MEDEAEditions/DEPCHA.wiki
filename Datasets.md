@@ -5,7 +5,7 @@ This includes an overview of all records that exist in DEPCHA, or that may be of
 - [DEPCHA Datasets](#depcha-datasets)
   * [Diary of Jeremiah White Graves](#diary-of-jeremiah-white-graves)
   * [Stagville Accounts](#stagville-accounts)
-    + [Blotter Commencing August 1808 (00133_sv0061)](#sub-heading-2)
+    + [Blotter Commencing August 1808 (00133_sv0061)](#blotter-commencing-august-1808-00133_sv0061)
     + ["Slave Ledger" ](#slave-ledger)
   * [Thos. W. Ward Disbursement Ledger](#thos-w-ward-disbursement-ledger)
   * [The Tax Rolls of Medieval Paris](#the-tax-rolls-of-medieval-paris)
@@ -28,17 +28,22 @@ This includes an overview of all records that exist in DEPCHA, or that may be of
 
 The digital edition of the George Washington Financial Papers (1748-1799) aims to make the business and budget files of US President George Washington accessible.
 
-* 1748-1799
-* USA
-* English
+* Editor: Jennifer Stertzer, Erica Cavanaugh 
+* Time: 1748-1799
+* Location: USA
+* Language: English
+* Data Origin: Drupal
+* 
 
 ## Thos. W. Ward Disbursement Ledger
 
-Accounts of Thos W. Ward Ltd from June 1934
+Accounts of Thos W. Ward Ltd from June 1934.
 
-* 1934
-* Sheffield, England
-* English
+* Editor: Naoki Kokaze
+* Time: 1934
+* Location: Sheffield, England
+* Language: English
+* Data Origin: XML/TEI 
 
 ## [The Tax Rolls of Medieval Paris](https://taxrolls.github.io/html/)
 
@@ -92,23 +97,16 @@ Cameron Family Papers Volume 73: 1792-1812 Slave ledger. Contains itemized purch
 * Language: English
 * Data Origin: From the Page XML/TEI-Export
 
-* [https://docs.google.com/spreadsheets/d/17ty3I0GELAK7Km2TuOQIhF6dyAEqti_QVAzE_6uWT68/edit#gid=0](https://docs.google.com/spreadsheets/d/17ty3I0GELAK7Km2TuOQIhF6dyAEqti_QVAzE_6uWT68/edit#gid=0)
-
-* Stagville Store, "complex plant age empire"
-* Daybooks with records of individual purchasers and seller
-* Relevant to research: bought and sold commodities
-* simple workflow that (student work)
-* Vision: discovery, (web)access, (re)use (comparable to https://www.daacs.org/ ), digital repository, 
-* Download → statistical analyses, InfoVis, local/family history
-* learn something about the 
-
 ## "Orphan Accounts"
 
-The collection of inventories produced by an office of the Florentine state, called the Magistrati dei Pupilli. This office created in the late 14th century at the request of Florentine families. Due primarily to recurrent plague in Florence starting in mid-14th century (arrived in 1348, re-appears 10 more times over the next 150 years) Families were unable to manage the wealthy estates of their minor relatives, who had inherited considerable assets upon the death of their benefactors. Families asked the state to take over. When Office of Orphans took on the management of a minor’s estate, a packet of documents was created to record actions taken on the minor’s behalf.
+The collection of inventories produced by an office of the Florentine state, called the Magistrati dei Pupilli. This office created in the late 14th century at the request of Florentine families. Due primarily to recurrent plague in Florence starting in mid-14th century families were unable to manage the wealthy estates of their minor relatives, who had inherited considerable assets upon the death of their benefactors. Families asked the state to take over. When the _Office of Orphans_ took on the management of a minor’s estate, a packet of documents was created to record actions taken on the minor’s behalf.
 
-* 14th century
-* Florence, Italy
-* Italian
+* Editor: Laura Morreale  
+* Time: 14th century
+* Location: Florence, Italy
+* Language: Italian
+* Data Origin: From the Page XML/TEI-Export
+
 
 # Datasets of interest
 
