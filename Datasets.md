@@ -71,11 +71,11 @@ The Tax Rolls of Medieval Paris is a TEI (Text Encoding Initiative)-based digita
 * Language: Dutch
 * Data Origin: Transcriptions in Word 
 
-## Wheaton Family Papers
+## [Wheaton Family Financial Records](https://digitalrepository.wheatoncollege.edu/handle/11040/31475)
 
 The Wheaton Family Papers include several books covering the period from 1828 to 1859, including the financial transactions of Laban Morey Wheaton, a business owner in Norton, Massachusetts in the United States of America.
 
-### Daybook
+### [Daybook](https://digitalrepository.wheatoncollege.edu/handle/11040/31665)
 
 * Editor: Hadewijch Masure
 * Institution: City Archive Leuven
