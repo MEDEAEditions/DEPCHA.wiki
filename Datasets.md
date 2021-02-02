@@ -84,6 +84,7 @@ The Wheaton Family Papers include several books covering the period from 1828 to
 
 ### ["Slave Ledger"](https://fromthepage.com/agbedavies/stagville-accounts/slave-ledger)
 
+Cameron Family Papers Volume 73: 1792-1812 Slave ledger. Contains itemized purchases made by slaves at Cameron store, including payments or services. Some entries show owner, residence, and/or occupation of slave. Many entries are crossed out and the volume is not arranged in chronological order. 58 pages. [Finding Aid](https://finding-aids.lib.unc.edu/00133/#folder_3617)
 
 * Editor: Anna Agbe-Davies, Sara Brumfieled, Ben Brumfieled  
 * Time: August 1808
