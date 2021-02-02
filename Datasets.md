@@ -24,6 +24,14 @@ This includes an overview of all records that exist in DEPCHA, or that may be of
 
 ## [MARPROF](http://marprof.univ-paris1.fr/) 
 
+Merchant accounting and profits in Europe and the Americas, 1750-1800
+
+* Editor: Pierre Gervais
+* Time: 1750-1800
+* Location:
+* Language: French
+* Data Origin: SQL DB
+
 ## [George Washington Financial Papers](http://financial.gwpapers.org/)
 
 The digital edition of the George Washington Financial Papers (1748-1799) aims to make the business and budget files of US President George Washington accessible.
@@ -33,7 +41,6 @@ The digital edition of the George Washington Financial Papers (1748-1799) aims t
 * Location: USA
 * Language: English
 * Data Origin: Drupal
-* 
 
 ## Thos. W. Ward Disbursement Ledger
 
