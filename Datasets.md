@@ -1,20 +1,28 @@
-### Table of Contents  
+# Table of Contents  
 
-- [Heading](#heading)
-  * [Sub-heading](#sub-heading)
-    + [Sub-sub-heading](#sub-sub-heading)
-- [Heading](#heading-1)
-  * [Sub-heading](#sub-heading-1)
-    + [Sub-sub-heading](#sub-sub-heading-1)
-- [Heading](#heading-2)
+- [Diary of Jeremiah White Graves](#diary-of-jeremiah-white-graves)
+- [Thos. W. Ward Disbursement Ledger](#thos-w-ward-disbursement-ledger)
+- [The Tax Rolls of Medieval Paris](#the-tax-rolls-of-medieval-paris)
+- [Wheaton Family Papers](#wheaton-family-papers)
   * [Sub-heading](#sub-heading-2)
-    + [Sub-sub-heading](#sub-sub-heading-2)
-# Diary of Jeremiah White Graves
+- [Cameron Family Papers (1757-1978)](#cameron-family-papers-1757-1978)
+  * [Blotter Commencing August 1808 (00133_sv0061)](#sub-heading-2)
+  * ["Slave Ledger" ](#slave-ledger)
+- ["Orphan Accounts"](#orphan-accounts)
+- [Die Schatullrechnungen Friedrichs des Großen](#orphan-accounts)
+- [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](#orphan-accounts)
+- [Schleiermachers Tageskalender 1808–1834](#orphan-accounts)
+- [Inner Temple Treasurers’, Stewards’, and Butlers’ Accounts ](#orphan-accounts)
 
-# [MARPROF](http://marprof.univ-paris1.fr/) 
+This includes an overview of all records that exist in DEPCHA, or that may be of interest.
 
+# DEPCHA
 
-# [George Washington Financial Papers](http://financial.gwpapers.org/)
+## Diary of Jeremiah White Graves
+
+## [MARPROF](http://marprof.univ-paris1.fr/) 
+
+## [George Washington Financial Papers](http://financial.gwpapers.org/)
 
 The digital edition of the George Washington Financial Papers (1748-1799) aims to make the business and budget files of US President George Washington accessible.
 
@@ -22,7 +30,7 @@ The digital edition of the George Washington Financial Papers (1748-1799) aims t
 * USA
 * English
 
-# Thos. W. Ward Disbursement Ledger
+## Thos. W. Ward Disbursement Ledger
 
 Accounts of Thos W. Ward Ltd from June 1934
 
@@ -30,7 +38,7 @@ Accounts of Thos W. Ward Ltd from June 1934
 * Sheffield, England
 * English
 
-# [The Tax Rolls of Medieval Paris](https://taxrolls.github.io/html/)
+## [The Tax Rolls of Medieval Paris](https://taxrolls.github.io/html/)
 
 The Tax Rolls of Medieval Paris is a TEI (Text Encoding Initiative)-based digital edition of the seven extant tax rolls from the tailles levied on the city of Paris by Philip the Fair between 1292 and 1313. These documents provide a wealth of information about the individual people, demographics, and history of the city.
 
@@ -38,9 +46,9 @@ The Tax Rolls of Medieval Paris is a TEI (Text Encoding Initiative)-based digita
 * Paris, France
 * French
 
-# City Accounts of Leuven
+## City Accounts of Leuven
 
-# Wheaton Family Papers
+## Wheaton Family Papers
 
 The Wheaton Family Papers include several books covering the period from 1828 to 1859, including the financial transactions of Laban Morey Wheaton, a business owner of a dry goods store in Norton, Massachusetts in the United States of America.
 
@@ -48,13 +56,13 @@ The Wheaton Family Papers include several books covering the period from 1828 to
 * Norton, Massachusetts, USA
 * English
 
-# [Cameron Family Papers (1757-1978)](https://fromthepage.com/unclibraries/00133-cameron)
+## [Cameron Family Papers (1757-1978)](https://fromthepage.com/unclibraries/00133-cameron)
 
-## [Stagville Accounts](https://fromthepage.com/agbedavies/stagville-accounts)
+### [Stagville Accounts](https://fromthepage.com/agbedavies/stagville-accounts)
 
-### [00133_sv0061, Blotter Commencing August 1808](https://fromthepage.com/agbedavies/stagville-accounts/00133-sv0061)
+#### [Blotter Commencing August 1808 (00133_sv0061)](https://fromthepage.com/agbedavies/stagville-accounts/00133-sv0061)
 
-### ["Slave Ledger"](https://fromthepage.com/agbedavies/stagville-accounts/slave-ledger)
+#### ["Slave Ledger"](https://fromthepage.com/agbedavies/stagville-accounts/slave-ledger)
 
 * [https://docs.google.com/spreadsheets/d/17ty3I0GELAK7Km2TuOQIhF6dyAEqti_QVAzE_6uWT68/edit#gid=0](https://docs.google.com/spreadsheets/d/17ty3I0GELAK7Km2TuOQIhF6dyAEqti_QVAzE_6uWT68/edit#gid=0)
 
@@ -66,7 +74,7 @@ The Wheaton Family Papers include several books covering the period from 1828 to
 * Download → statistical analyses, InfoVis, local/family history
 * learn something about the 
 
-# "Orphan Accounts"
+## "Orphan Accounts"
 
 The collection of inventories produced by an office of the Florentine state, called the Magistrati dei Pupilli. This office created in the late 14th century at the request of Florentine families. Due primarily to recurrent plague in Florence starting in mid-14th century (arrived in 1348, re-appears 10 more times over the next 150 years) Families were unable to manage the wealthy estates of their minor relatives, who had inherited considerable assets upon the death of their benefactors. Families asked the state to take over. When Office of Orphans took on the management of a minor’s estate, a packet of documents was created to record actions taken on the minor’s behalf.
 
@@ -74,24 +82,26 @@ The collection of inventories produced by an office of the Florentine state, cal
 * Florence, Italy
 * Italian
 
-# Trading Consequences
+# Datasets of interest
+
+## Trading Consequences
 
 * [http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus](http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus)
 * [https://github.com/digtrade/digtrade ](https://github.com/digtrade/digtrade )
 
 
-# [Die Schatullrechnungen Friedrichs des Großen](https://quellen.perspectivia.net/de/schatullrechnungen/start)
+## [Die Schatullrechnungen Friedrichs des Großen](https://quellen.perspectivia.net/de/schatullrechnungen/start)
 
 Kommentierte Edition der Stiftung Preußische Schlösser und Gärten Berlin-Brandenburg und des Geheimen Staatsarchivs Preußischer Kulturbesitz in Zusammenarbeit mit dem Research Center Sanssouci (RECS) und perspectivia.net.
 
-# [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](https://actaborussica.bbaw.de/themen/thema2_beispiel3.xql)
+## [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](https://actaborussica.bbaw.de/themen/thema2_beispiel3.xql)
 
-# [Schleiermachers Tageskalender 1808–1834](https://schleiermacher-digital.de/tageskalender/detail.xql?id=S0010276&range=02&view=k)
+## [Schleiermachers Tageskalender 1808–1834](https://schleiermacher-digital.de/tageskalender/detail.xql?id=S0010276&range=02&view=k)
 
 Tageskalender 1808, erarbeitet von Wolfgang Virmond unter Mitarbeit von Holden Kelm. In: schleiermacher digital / Schleiermachers Tageskalender 1808–1834, hg. v. Elisabeth Blumrich, Christiane Hackel, Wolfgang Virmond. Berlin-Brandenburgische Akademie der Wissenschaften, Berlin. URL: https://schleiermacher-digital.de/ediarum_pzwei/projects/schleiermacher/web/tageskalender/detail.xql?id=S0010276&range=02&view=l
 
 
-# [Inner Temple Treasurers’, Stewards’, and Butlers’ Accounts](https://cwrc.ca/islandora/object/reed%3A1ec1ceaa-09bd-46f4-b12c-fec798a873da)
+## [Inner Temple Treasurers’, Stewards’, and Butlers’ Accounts](https://cwrc.ca/islandora/object/reed%3A1ec1ceaa-09bd-46f4-b12c-fec798a873da)
 
 * [Masques by the Inns of Court, 1612/13-1613/14](https://beta.cwrc.ca/reed-london/masques/masques-1612-14)
 * [https://ereed.library.utoronto.ca/](https://ereed.library.utoronto.ca/)
