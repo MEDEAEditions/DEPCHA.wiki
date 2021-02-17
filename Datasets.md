@@ -85,6 +85,8 @@ The Wheaton Family Papers include several books covering the period from 1828 to
 * Language: English
 * Data Origin: XML/TEI + BK-Ontology Annotation 
 
+Metadata: https://digitalrepository.wheatoncollege.edu/handle/11040/31665?show=full
+
 ## [Stagville Accounts](https://fromthepage.com/agbedavies/stagville-accounts)
 
 ### [Blotter Commencing August 1808 (00133_sv0061)](https://fromthepage.com/agbedavies/stagville-accounts/00133-sv0061)
