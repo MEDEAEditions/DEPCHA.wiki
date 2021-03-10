@@ -193,6 +193,8 @@ Tageskalender 1808, erarbeitet von Wolfgang Virmond unter Mitarbeit von Holden K
 
 ## [The account books of the merchant family Spängler](https://www.spaengler-haushaltsbuecher.at)
 
+* https://www.spaengler-haushaltsbuecher.at/introduction
+
 
 
 
