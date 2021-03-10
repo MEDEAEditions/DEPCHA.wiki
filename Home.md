@@ -11,4 +11,3 @@
 * [Retrieval](https://github.com/MEDEAEditions/DEPCHA/wiki/Retrieval)
 * [User Requirements](https://github.com/MEDEAEditions/DEPCHA/wiki/User-Requirements)
 * [Web Representation](https://github.com/MEDEAEditions/DEPCHA/wiki/Web-Representation)
-* [Related Work](https://github.com/MEDEAEditions/DEPCHA/wiki/Related-Work-and-Projects)
