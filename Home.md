@@ -2,7 +2,7 @@
 
 * [Data Acquisition](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Acquisition)
 * [Data Modelling](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Modelling)
-* [Data Sets](https://github.com/MEDEAEditions/DEPCHA/wiki/Data-Sets)
+* [Data Sets](https://github.com/MEDEAEditions/DEPCHA/wiki/Datasets)
 * [Historical Accounting](https://github.com/MEDEAEditions/DEPCHA/wiki/Historical-Accounting)
 * [Information Visualization](https://github.com/MEDEAEditions/DEPCHA/wiki/Information-Visualization)
 * [Linked Open Data](https://github.com/MEDEAEditions/DEPCHA/wiki/Linked-Open-Data)
