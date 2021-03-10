@@ -76,6 +76,11 @@ The Tax Rolls of Medieval Paris is a TEI (Text Encoding Initiative)-based digita
 
 The Wheaton Family Papers include several books covering the period from 1828 to 1859, including the financial transactions of Laban Morey Wheaton, a business owner in Norton, Massachusetts in the United States of America.
 
+### Additional material 
+
+* https://collections.leventhalmap.org/search/commonwealth:x059cb646
+* connecting involved persons to this map
+
 ### [Daybook](https://digitalrepository.wheatoncollege.edu/handle/11040/31665)
 
 * Editor: Hadewijch Masure
