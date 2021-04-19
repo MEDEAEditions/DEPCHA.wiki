@@ -12,7 +12,7 @@ This includes an overview of all records that exist in DEPCHA, or that may be of
   * ["Orphan Accounts"](#orphan-accounts)
   * [Wheaton Family Financial Records](#wheaton-family-financial-records)
     + [Daybook](#daybook)
-  * [Burgos Ledger](#burgos)
+  * [Burgos Ledger](#burgos-ledger)
 
 - [Datasets of interest](#datasets-of-interest)
   * [Die Schatullrechnungen Friedrichs des Großen](#die-schatullrechnungen-friedrichs-des-großen)
@@ -123,7 +123,7 @@ The collection of inventories produced by an office of the Florentine state, cal
 * Language: Italian
 * Data Origin: From the Page XML/TEI-Export
 
-## [Burgos Ledger]
+## Burgos Ledger
 
 * https://docs.google.com/presentation/d/17IHwXtivgvGWWwnA8BO2nNZbyGcKDpW4gQK7rAnNx4U/edit#slide=id.gc4503cfb34_0_17
 
