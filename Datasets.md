@@ -24,7 +24,7 @@ Other collections/datasets of interest (suitable for a future integration in DEP
   * [Die Schatullrechnungen Friedrichs des Großen](#die-schatullrechnungen-friedrichs-des-großen)
   * [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](#die-sprache-der-monarchie-genehmigter-etat-der-königlichen-hof-staats-casse-beispiel)
   * [Inner Temple Treasurers’, Stewards’, and Butlers’ Accounts ](#inner-temple-treasurers-stewards-and-butlers-accounts)
-  * [Online Census 1211-1499 Digital Edition](#online-census-12111499-digital-edition)
+  * [Online Census 1211-1499 Digital Edition](#online-census-1211-1499-digital-edition)
   * [Schleiermachers Tageskalender 1808–1834](#schleiermachers-tageskalender-18081834)
   * [The account books of the merchant family Spängler](#the-account-books-of-the-merchant-family-spängler)
   * [Trading Consequences](#trading-consequences)
