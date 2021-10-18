@@ -31,7 +31,7 @@ Other collections/datasets of interest (suitable for a future integration in DEP
 
 
 
-# [DEPCHA Collection]
+# DEPCHA Collection
 
 ## [Burgos Ledger]
 
@@ -64,7 +64,7 @@ Other collections/datasets of interest (suitable for a future integration in DEP
 # Further Collections and Datasets of interest
 
 
-##  A census of Florentine private account books from 13th-15th century
+## [A census of Florentine private account books from 13th-15th century]
 
 * Francesco Bettarini
 * Venice Centre for Digital and Public Humanities (VeDPH)
@@ -119,7 +119,7 @@ Kommentierte Edition der Stiftung Preußische Schlösser und Gärten Berlin-Bran
 * [https://ereed.library.utoronto.ca/](https://ereed.library.utoronto.ca/)
 
 
-## Online Census 1211-1499 Digital Edition
+## [Online Census 1211-1499 Digital Edition]
 
 * Daniele Fusi 
 * legacy data - Excel spreadsheet
@@ -139,7 +139,7 @@ Tageskalender 1808, erarbeitet von Wolfgang Virmond unter Mitarbeit von Holden K
 * https://www.spaengler-haushaltsbuecher.at/introduction
 
 
-## Trading Consequences
+## [Trading Consequences]
 
 * [http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus](http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus)
 * [https://github.com/digtrade/digtrade ](https://github.com/digtrade/digtrade )
