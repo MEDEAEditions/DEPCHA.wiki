@@ -27,7 +27,7 @@ Other collections/datasets of interest (suitable for a future integration in DEP
   * [Online Census 1211-1499 Digital Edition](#online-census-12111499-digital-edition)
   * [Schleiermachers Tageskalender 1808–1834](#schleiermachers-tageskalender-18081834)
   * [The account books of the merchant family Spängler](#the-account-books-of-the-merchant-family-spängler)
-  * [Trading Consequences](#trading-consequences]
+  * [Trading Consequences](#trading-consequences)
 
 
 
