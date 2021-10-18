@@ -19,7 +19,7 @@ Overview of all records that exist in DEPCHA:
 
 Other collections/datasets of interest (suitable for a future integration in DEPCHA).
 
-- [Further Collections/Datasets Of Interest](#further-collections-and-datasets-of-interest)
+- [Further Collections/Datasets of interest](#further-collections-and-datasets-of-interest)
   * [Die Schatullrechnungen Friedrichs des Großen](#die-schatullrechnungen-friedrichs-des-großen)
   * [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](#die-sprache-der-monarchie-genehmigter-etat-der-königlichen-hof-staats-casse-beispiel)
   * [Inner Temple Treasurers’, Stewards’, and Butlers’ Accounts ](#inner-temple-treasurers-stewards-and-butlers-accounts)
