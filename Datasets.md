@@ -20,10 +20,14 @@ Overview of all records that exist in DEPCHA:
 Other collections/datasets of interest (suitable for a future integration in DEPCHA).
 
 - [Further Collections/Datasets of interest](#further-collections-and-datasets-of-interest)
+  * [A census of Florentine private account books from 13th-15th century](#a-census-of-florentine-private-account-books-from-13th15th-century)
   * [Die Schatullrechnungen Friedrichs des Großen](#die-schatullrechnungen-friedrichs-des-großen)
   * [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](#die-sprache-der-monarchie-genehmigter-etat-der-königlichen-hof-staats-casse-beispiel)
   * [Inner Temple Treasurers’, Stewards’, and Butlers’ Accounts ](#inner-temple-treasurers-stewards-and-butlers-accounts)
+  * [Online Census 1211-1499 Digital Edition](#online-census-12111499-digital-edition)
   * [Schleiermachers Tageskalender 1808–1834](#schleiermachers-tageskalender-18081834)
+  * [The account books of the merchant family Spängler](#the-account-books-of-the-merchant-family-spängler)
+  * [Trading Consequences](#trading-consequences]
 
 
 
@@ -109,17 +113,13 @@ Kommentierte Edition der Stiftung Preußische Schlösser und Gärten Berlin-Bran
 ## [Die Sprache der Monarchie, Genehmigter Etat der Königlichen Hof-Staats-Casse., Beispiel](https://actaborussica.bbaw.de/themen/thema2_beispiel3.xql)
 
 
-## [Schleiermachers Tageskalender 1808–1834](https://schleiermacher-digital.de/tageskalender/detail.xql?id=S0010276&range=02&view=k)
-
-Tageskalender 1808, erarbeitet von Wolfgang Virmond unter Mitarbeit von Holden Kelm. In: schleiermacher digital / Schleiermachers Tageskalender 1808–1834, hg. v. Elisabeth Blumrich, Christiane Hackel, Wolfgang Virmond. Berlin-Brandenburgische Akademie der Wissenschaften, Berlin. URL: https://schleiermacher-digital.de/ediarum_pzwei/projects/schleiermacher/web/tageskalender/detail.xql?id=S0010276&range=02&view=l
-
-
 ## [Inner Temple Treasurers’, Stewards’, and Butlers’ Accounts](https://cwrc.ca/islandora/object/reed%3A1ec1ceaa-09bd-46f4-b12c-fec798a873da)
 
 * [Masques by the Inns of Court, 1612/13-1613/14](https://beta.cwrc.ca/reed-london/masques/masques-1612-14)
 * [https://ereed.library.utoronto.ca/](https://ereed.library.utoronto.ca/)
 
-## Online Census 1211-1499  Digital Edition
+
+## Online Census 1211-1499 Digital Edition
 
 * Daniele Fusi 
 * legacy data - Excel spreadsheet
@@ -129,16 +129,20 @@ Tageskalender 1808, erarbeitet von Wolfgang Virmond unter Mitarbeit von Holden K
 * https://de.wikipedia.org/wiki/Francesco_Datini 
 
 
-## Trading Consequences
+## [Schleiermachers Tageskalender 1808–1834](https://schleiermacher-digital.de/tageskalender/detail.xql?id=S0010276&range=02&view=k)
 
-* [http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus](http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus)
-* [https://github.com/digtrade/digtrade ](https://github.com/digtrade/digtrade )
+Tageskalender 1808, erarbeitet von Wolfgang Virmond unter Mitarbeit von Holden Kelm. In: schleiermacher digital / Schleiermachers Tageskalender 1808–1834, hg. v. Elisabeth Blumrich, Christiane Hackel, Wolfgang Virmond. Berlin-Brandenburgische Akademie der Wissenschaften, Berlin. URL: https://schleiermacher-digital.de/ediarum_pzwei/projects/schleiermacher/web/tageskalender/detail.xql?id=S0010276&range=02&view=l
 
 
 ## [The account books of the merchant family Spängler](https://www.spaengler-haushaltsbuecher.at)
 
 * https://www.spaengler-haushaltsbuecher.at/introduction
 
+
+## Trading Consequences
+
+* [http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus](http://tradingconsequences.blogs.edina.ac.uk/about/the-corpus)
+* [https://github.com/digtrade/digtrade ](https://github.com/digtrade/digtrade )
 
 
 
