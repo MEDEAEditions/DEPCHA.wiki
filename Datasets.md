@@ -6,7 +6,7 @@ Overview of all records that exist in DEPCHA:
   * [Burgos Ledger](#burgos-ledger)
   * [City Accounts of Leuven](#city-accounts-of-leuven)
   * [Diary of Jeremiah White Graves](#diary-of-jeremiah-white-graves)
-  * [Merchant accounting and profits in Europe and the Americas (MARPROF)](#merchant-accounting-and-profits-in-europe-and-the-americas-(marprof))
+  * [Merchant accounting and profits in Europe and the Americas (MARPROF)](#merchant-accounting-and-profits-in-europe-and-the-americas-marprof)
   * ["Orphan Accounts"](#orphan-accounts)
   * [Stagville Accounts](#stagville-accounts)
     + [Blotter Commencing August 1808 (00133_sv0061)](#blotter-commencing-august-1808-00133_sv0061)
