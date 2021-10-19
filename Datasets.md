@@ -8,6 +8,8 @@ Overview of all records that exist in DEPCHA:
   * [Diary of Jeremiah White Graves](#diary-of-jeremiah-white-graves)
   * [Merchant accounting and profits in Europe and the Americas (MARPROF)](#merchant-accounting-and-profits-in-europe-and-the-americas-marprof)
   * ["Orphan Accounts"](#orphan-accounts)
+  * [Schlandersberger Rechnungen](#schlandersberger-rechnungen)
+  * [Schlitz](#schlitz)
   * [Stagville Accounts](#stagville-accounts)
     + [Blotter Commencing August 1808 (00133_sv0061)](#blotter-commencing-august-1808-00133_sv0061)
     + ["Slave Ledger"](#slave-ledger)
@@ -44,6 +46,10 @@ Other collections/datasets of interest (suitable for a future integration in DEP
 ## [Merchant accounting and profits in Europe and the Americas (MARPROF)](http://marprof.univ-paris1.fr/) 
 
 ## ["Orphan Accounts"]
+
+## ["Schlandersberger Rechnungen"]
+
+## ["Schlitz"]
 
 ## [Stagville Accounts](https://fromthepage.com/agbedavies/stagville-accounts)
 
