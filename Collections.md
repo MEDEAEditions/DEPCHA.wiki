@@ -3,15 +3,16 @@
 Overview of all records that exist in DEPCHA:
 
 - [DEPCHA Collections/Datasets](#depcha-collection)
+  * [Annata SS. Pietro e Sebastiano 1485](#annata-ss-pietro-e-sebastiano-1485)
   * [Burgos Ledger](#burgos-ledger)
   * [City Accounts of Leuven](#city-accounts-of-leuven)
   * [Diary of Jeremiah White Graves](#diary-of-jeremiah-white-graves)
   * [Merchant accounting and profits in Europe and the Americas (MARPROF)](#merchant-accounting-and-profits-in-europe-and-the-americas-marprof)
   * ["Orphan Accounts"](#orphan-accounts)
-  * [Schlandersberger Rechnungen](#schlandersberger-rechnungen)
+  * [Schlandersberger Accounts](#schlandersberger-accounts)
   * [Schlitz](#schlitz)
   * [Stagville Accounts](#stagville-accounts)
-    + [Blotter Commencing August 1808 (00133_sv0061)](#blotter-commencing-august-1808-00133_sv0061)
+    + [Blotter Commencing August 1808](#blotter-commencing-august-1808-00133_sv0061)
     + ["Slave Ledger"](#slave-ledger)
   * [The Tax Rolls of Medieval Paris](#the-tax-rolls-of-medieval-paris)
   * [Thos. W. Ward Disbursement Ledger](#thos-w-ward-disbursement-ledger)
@@ -34,6 +35,8 @@ Other collections/datasets of interest (suitable for a future integration in DEP
 
 
 # DEPCHA Collection
+
+## [Annata SS. Pietro e Sebastiano 1485]
 
 ## [Burgos Ledger]
 
