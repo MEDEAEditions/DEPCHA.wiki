@@ -12,7 +12,7 @@ Overview of all records that exist in DEPCHA:
   * [Schlandersberger Accounts](#schlandersberger-accounts)
   * [Schlitz](#schlitz)
   * [Stagville Accounts](#stagville-accounts)
-    + [Blotter Commencing August 1808](#blotter-commencing-august-1808-00133_sv0061)
+    + [Blotter Commencing August 1808](#blotter-commencing-august-1808)
     + ["Slave Ledger"](#slave-ledger)
   * [The Tax Rolls of Medieval Paris](#the-tax-rolls-of-medieval-paris)
   * [Thos. W. Ward Disbursement Ledger](#thos-w-ward-disbursement-ledger)
@@ -56,7 +56,7 @@ Other collections/datasets of interest (suitable for a future integration in DEP
 
 ## [Stagville Accounts](https://fromthepage.com/agbedavies/stagville-accounts)
 
-### [Blotter Commencing August 1808 (00133_sv0061)](https://fromthepage.com/agbedavies/stagville-accounts/00133-sv0061)
+### [Blotter Commencing August 1808](https://fromthepage.com/agbedavies/stagville-accounts/00133-sv0061)
 
 ### ["Slave Ledger"](https://fromthepage.com/agbedavies/stagville-accounts/slave-ledger)
 
