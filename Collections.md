@@ -40,15 +40,15 @@ Other collections/datasets of interest (suitable for a future integration in DEP
 
 ## [Burgos Ledger]
 
-<dc:title>**Burgos Ledger**</dc:title>
-<dc:subject>**Business Accounts**</dc:subject>
-<dc:description>**The Salamanca Company was from Burgos, Northern Spain, one of the main centers of commercial networks stretching through Europe, **
-                **Mediterranean and New World. Merchants of Burgos expanded their activities from exporting sheep fleece to financial services such as **
-                **foreign remittance. Books were created with double entry method and found in a judiciary section of the Provincial Archive of **
-                **Burgos.**</dc:description>
-<dc:publisher>**Institute Centre for Information Modelling, University of Graz**</dc:publisher>
-<dc:contributor>**Naoki Kokaze**</dc:contributor>
-<dc:contributor>**Satoru Nakamura**</dc:contributor>
+> <dc:title>**Burgos Ledger**</dc:title>
+> <dc:subject>**Business Accounts**</dc:subject>
+> <dc:description>**The Salamanca Company was from Burgos, Northern Spain, one of the main centers of commercial networks stretching through Europe, **
+>                 **Mediterranean and New World. Merchants of Burgos expanded their activities from exporting sheep fleece to financial services such as **
+>                 **foreign remittance. Books were created with double entry method and found in a judiciary section of the Provincial Archive of **
+>                 **Burgos.**</dc:description>
+> <dc:publisher>**Institute Centre for Information Modelling, University of Graz**</dc:publisher>
+> <dc:contributor>**Naoki Kokaze**</dc:contributor>
+> <dc:contributor>**Satoru Nakamura**</dc:contributor>
    
 
 
