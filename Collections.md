@@ -40,15 +40,25 @@ Other collections/datasets of interest (suitable for a future integration in DEP
 
 ## [Burgos Ledger]
 
-> <dc:title>**Burgos Ledger**</dc:title>
-> <dc:subject>**Business Accounts**</dc:subject>
-> <dc:description>**The Salamanca Company was from Burgos, Northern Spain, one of the main centers of commercial networks stretching through Europe, **
->                 **Mediterranean and New World. Merchants of Burgos expanded their activities from exporting sheep fleece to financial services such as **
->                 **foreign remittance. Books were created with double entry method and found in a judiciary section of the Provincial Archive of **
->                 **Burgos.**</dc:description>
-> <dc:publisher>**Institute Centre for Information Modelling, University of Graz**</dc:publisher>
-> <dc:contributor>**Naoki Kokaze**</dc:contributor>
-> <dc:contributor>**Satoru Nakamura**</dc:contributor>
+* \<dc:title>**_Burgos Ledger_**</dc:title>
+* \<dc:subject>**_Business Accounts_**</dc:subject>
+* \<dc:description>**_The Salamanca Company was from Burgos, Northern Spain, one of the main centers of commercial networks stretching through Europe, 
+                      Mediterranean and New World. Merchants of Burgos expanded their activities from exporting sheep fleece to financial services such 
+                      as foreign remittance. Books were created with double entry method and found in a judiciary section of the Provincial Archive of 
+                      Burgos._**</dc:description>
+* \<dc:publisher>**_Institute Centre for Information Modelling, University of Graz_**</dc:publisher>
+* \<dc:contributor>**_Naoki Kokaze_**</dc:contributor>
+* \<dc:contributor>**_Satoru Nakamura_**</dc:contributor>
+* \<dc:contributor>_**Yusuke Nakamura**_</dc:contributor>
+* \<dc:contributor>_**Takeshi Fushimi**_</dc:contributor>
+* \<dc:date>**_1558_**</dc:date>
+* \<dc:coverage>**_Burgos, Spain_**</dc:coverage>
+* \<dc:language>_**es**_</dc:language>
+* \<dc:rights>_**https://creativecommons.org/licenses/by/4.0/**_</dc:rights>
+* \<dc:relation>_**https://docs.google.com/presentation/d/17IHwXtivgvGWWwnA8BO2nNZbyGcKDpW4gQK7rAnNx4U/edit#slide=id.gb575f404de_2_117**_</dc:relation>
+* \<dc:format>_**XML/TEI**_</dc:format>
+\<dc:type>_**Collection**_</dc:type>
+\<dc:identifier>_**https://gams.uni-graz.at/context:depcha.burgos**_</dc:identifier>
    
 
 
