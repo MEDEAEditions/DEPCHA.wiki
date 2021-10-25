@@ -38,24 +38,21 @@ Other collections/datasets of interest (suitable for a future integration in DEP
 
 ## [Annata SS. Pietro e Sebastiano 1485]
 
-`<dc:title>Burgos Ledger</dc:title>`
-`<dc:subject>Business Accounts</dc:subject>`
-`<dc:description>The Salamanca Company was from Burgos, Northern Spain, one of the main centers of commercial networks stretching through Europe, Mediterranean and New World. Merchants of Burgos expanded their activities from exporting sheep fleece to financial services such as foreign remittance. Books were created with double entry method and found in a judiciary section of the Provincial Archive of Burgos.</dc:description>`
-`<dc:publisher>Institute Centre for Information Modelling, University of Graz</dc:publisher>`
-`<dc:contributor>Naoki Kokaze</dc:contributor>`
-`<dc:contributor>Satoru Nakamura</dc:contributor>`
-    `<dc:contributor>Yusuke Nakamura</dc:contributor>`
-    `<dc:contributor>Takeshi Fushimi</dc:contributor>`
-    `<dc:date>1558</dc:date>`
-    `<dc:coverage>Burgos, Spain</dc:coverage>`
-    `<dc:language>es</dc:language>`
-    `<dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>`
-    `<dc:relation>https://docs.google.com/presentation/d/17IHwXtivgvGWWwnA8BO2nNZbyGcKDpW4gQK7rAnNx4U/edit#slide=id.gb575f404de_2_117</dc:relation>`
-    `<dc:format>XML/TEI</dc:format>`
-    `<dc:type>Collection</dc:type>`
-    `<dc:identifier>https://gams.uni-graz.at/context:depcha.burgos</dc:identifier>`
-
 ## [Burgos Ledger]
+
+    <dc:title>**Burgos Ledger**</dc:title>
+    <dc:subject>**Business Accounts**</dc:subject>
+    <dc:description>**The Salamanca Company was from Burgos, Northern Spain, one of the main centers of commercial networks stretching through Europe, **
+                    **Mediterranean and New World. Merchants of Burgos expanded their activities from exporting sheep fleece to financial services such as **
+                    **foreign remittance. Books were created with double entry method and found in a judiciary section of the Provincial Archive of **
+                    **Burgos.**</dc:description>
+    <dc:publisher>**Institute Centre for Information Modelling, University of Graz**</dc:publisher>
+    <dc:contributor>**Naoki Kokaze**</dc:contributor>
+    <dc:contributor>**Satoru Nakamura**</dc:contributor>
+   
+
+
+
 
 ## [City Accounts of Leuven]
 
