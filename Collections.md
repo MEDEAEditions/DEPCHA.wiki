@@ -37,7 +37,7 @@ Other collections/datasets of interest (suitable for a future integration in DEP
 # DEPCHA Collection
 
 
-##[Annata SS. Pietro e Sebastiano 1485 (SSPS)]
+## [Annata SS. Pietro e Sebastiano 1485 (SSPS)]
 
 ```
 <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
