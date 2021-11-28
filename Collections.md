@@ -20,7 +20,7 @@ Overview of all records that exist in DEPCHA:
     + [Daybook](#daybook)
   
 
-Other collections/datasets of interest (suitable for a future integration in DEPCHA).
+Other collections/datasets of interest (suitable for a future integration in DEPCHA):
 
 - [Further Collections/Datasets of interest](#further-collections-and-datasets-of-interest)
   * [A census of Florentine private account books from 13th-15th century](#a-census-of-florentine-private-account-books-from-13th-15th-century)
